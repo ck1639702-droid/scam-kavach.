@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scam Kavach – Your Digital Safety Shield</title>
+<style>
+:root{--bg:#f3f7fb;--card:#fff;--ink:#0b1f3a;--mut:#52637a;--line:#d8e2ee;--navy:#0b1f3a;--navy2:#143a6b;--teal:#0fb5a6;--red:#d92d3a;--amb:#e8890c;--grn:#1a9b57;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#07111f;--card:#0f2038;--ink:#eaf2fb;--mut:#9db0c8;--line:#1f3555}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#07111f;--card:#0f2038;--ink:#eaf2fb;--mut:#9db0c8;--line:#1f3555}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Segoe UI","Noto Sans","Noto Sans Kannada","Noto Sans Devanagari",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:20}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;cursor:pointer;background:none;border:0;color:#fff}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button,select{font:inherit;font-size:16px;padding:10px 16px;border-radius:10px;border:1px solid #2b4d7f;background:transparent;color:#fff;cursor:pointer;min-height:44px}
+nav button.on{background:var(--teal);border-color:var(--teal);color:#032a27;font-weight:700}
+select{background:#143a6b}
+main{max-width:1050px;margin:0 auto;padding:20px}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0a7f7a);color:#fff;border-radius:24px;padding:40px 28px;display:grid;gap:24px;grid-template-columns:1.4fr 1fr;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0 0 12px}
+.hero p{color:#cfe3f7;margin:0 0 20px;max-width:52ch}
+.shield{width:180px;justify-self:center;animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.btn{font:inherit;font-weight:700;font-size:19px;padding:16px 28px;border-radius:14px;border:0;cursor:pointer;background:var(--teal);color:#032a27;min-height:54px}
+.btn.alt{background:transparent;border:2px solid var(--teal);color:var(--ink)}
+.btn.red{background:var(--red);color:#fff}
+button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{display:block;font-size:34px;color:var(--teal)}
+h2{font-size:26px;margin:32px 0 6px}
+.card .ic{font-size:30px}
+.card h3{margin:6px 0 4px;font-size:19px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+textarea,input{width:100%;font:inherit;padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{min-height:170px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0;align-items:center}
+.chip{font:inherit;font-size:15px;padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.res{border-radius:20px;border:3px solid var(--c);background:var(--card);padding:22px;margin-top:20px}
+.meter{height:20px;border-radius:12px;background:var(--line);overflow:hidden;margin:10px 0}
+.meter i{display:block;height:100%;width:0;background:var(--c);transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.big{font-size:44px;font-weight:800;color:var(--c)}
+.stop{background:var(--red);color:#fff;padding:16px;border-radius:14px;font-weight:700;margin:14px 0}
+.flag{display:inline-block;background:color-mix(in srgb,var(--c) 15%,transparent);border:1px solid var(--c);padding:4px 12px;border-radius:16px;margin:3px;font-size:16px}
+.res ul{margin:6px 0;padding-left:22px}
+.cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ct{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px;border:2px solid var(--line);border-radius:12px;margin:8px 0;cursor:pointer}
+.ct.sel{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent)}
+footer{background:var(--navy);color:#9fb6d3;text-align:center;padding:24px 16px;margin-top:40px;font-size:15px}
+.toast{margin-top:10px;color:var(--grn);font-weight:700}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.shield{width:110px}}
+</style>
+</head>
+<body>
+<header>
+<button class="logo" onclick="go('home')" aria-label="Scam Kavach home"><svg width="34" height="34" viewBox="0 0 64 64"><path d="M32 4 56 13v18c0 15-10 25-24 29C18 56 8 46 8 31V13z" fill="#0fb5a6"/><path d="m21 32 8 8 15-17" stroke="#0b1f3a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Scam Kavach</button>
+<nav id="nav"></nav>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option></select>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<script>
+const L={en:{tag:"Your Digital Safety Shield.",home:"Home",an:"Scam Analyzer",ci:"Trusted Circle",cta:"Check a Suspicious Message",wt:"A shield for every phone call and message",wd:"Scam Kavach reads what a message actually says, not just who sent it, and warns you in your own language before you lose money.",s1:"Messages Analyzed",s2:"Scams Detected",s3:"Users Protected",s4:"Trusted Circle Alerts",how:"How it protects you",h:["Detect","Spot suspicious signals such as threats, links and requests for OTP or money.","Analyze","AI-style context analysis understands the full story of the conversation.","Protect","Clear warnings, spoken aloud, plus alerts to your family."],types:"Common scam types",open:"Open Scam Analyzer",ph:"Paste an SMS, WhatsApp message, email or call transcript here…",analyze:"Analyze Message",clear:"Clear",mic:"🎤 Speak",speak:"🔊 Speak Warning",score:"Risk score",cat:"Scam category",flags:"Red flags detected",why:"What this means",do:"What you should do",dont:"What you should NOT do",stop:"STOP! Do not transfer money, share OTPs, click suspicious links, or install remote-access applications. Verify with someone you trust.",samples:"Try a sample message",lv:{LOW:"Low risk",MEDIUM:"Suspicious – medium risk",HIGH:"High risk"},empty:"Please enter or paste a message first.",none:"No scam signals found",ciT:"Trusted Circle",ciD:"Add family members you trust. When a message looks dangerous, send them an alert.",name:"Name",phone:"Phone number (with country code)",add:"Add contact",saved:"Saved contacts",noc:"No contacts yet.",alert:"Send Alert",pick:"Tap a contact to select",sent:"Alert opened in WhatsApp.",del:"Remove",last:"Last analyzed message",foot:"Prototype built for a hackathon. Cyber fraud helpline: 1930 · cybercrime.gov.in",D:{HIGH:["Stop replying and hang up.","Call the cyber helpline 1930 or report at cybercrime.gov.in.","Show this message to a family member you trust."],MEDIUM:["Verify using the official app, website or number printed on your card.","Ask a trusted family member before acting."],LOW:["Stay alert. If anything feels wrong, check with someone you trust."]},N:["Do not send money or share OTP, PIN, CVV or passwords.","Do not click links or install apps from strangers.","Do not stay on video call with someone claiming to be police."],E:{HIGH:"This message uses fear, urgency and requests that real banks, police and courts never make by phone or message.",MEDIUM:"Some parts of this message look suspicious. Check before you act.",LOW:"We found no strong scam signals, but never share OTPs or send money to people you have not verified."}},
+kn:{tag:"ನಿಮ್ಮ ಡಿಜಿಟಲ್ ಸುರಕ್ಷಾ ಕವಚ.",home:"ಮುಖಪುಟ",an:"ಸ್ಕ್ಯಾಮ್ ವಿಶ್ಲೇಷಕ",ci:"ವಿಶ್ವಾಸಾರ್ಹ ವಲಯ",cta:"ಸಂಶಯಾಸ್ಪದ ಸಂದೇಶ ಪರಿಶೀಲಿಸಿ",wt:"ಪ್ರತಿ ಕರೆ ಮತ್ತು ಸಂದೇಶಕ್ಕೆ ಒಂದು ಕವಚ",wd:"ಸ್ಕ್ಯಾಮ್ ಕವಚ ಸಂದೇಶದ ವಿಷಯವನ್ನು ಓದಿ, ನೀವು ಹಣ ಕಳೆದುಕೊಳ್ಳುವ ಮೊದಲು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಎಚ್ಚರಿಸುತ್ತದೆ.",s1:"ವಿಶ್ಲೇಷಿಸಿದ ಸಂದೇಶಗಳು",s2:"ಪತ್ತೆಯಾದ ವಂಚನೆಗಳು",s3:"ರಕ್ಷಿತ ಬಳಕೆದಾರರು",s4:"ವಿಶ್ವಾಸಾರ್ಹ ವಲಯ ಎಚ್ಚರಿಕೆಗಳು",how:"ಇದು ನಿಮ್ಮನ್ನು ಹೇಗೆ ರಕ್ಷಿಸುತ್ತದೆ",h:["ಪತ್ತೆ","ಬೆದರಿಕೆ, ಲಿಂಕ್, ಒಟಿಪಿ ಅಥವಾ ಹಣದ ಬೇಡಿಕೆಯಂತಹ ಸಂಶಯಾಸ್ಪದ ಸೂಚನೆಗಳನ್ನು ಗುರುತಿಸುತ್ತದೆ.","ವಿಶ್ಲೇಷಣೆ","AI ಶೈಲಿಯ ಸಂದರ್ಭ ವಿಶ್ಲೇಷಣೆ ಸಂಭಾಷಣೆಯ ಪೂರ್ಣ ಕಥೆಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುತ್ತದೆ.","ರಕ್ಷಣೆ","ಸ್ಪಷ್ಟ ಎಚ್ಚರಿಕೆ, ಧ್ವನಿಯಲ್ಲಿ, ಜೊತೆಗೆ ಕುಟುಂಬಕ್ಕೆ ಸೂಚನೆ."],types:"ಸಾಮಾನ್ಯ ವಂಚನೆ ವಿಧಗಳು",open:"ಸ್ಕ್ಯಾಮ್ ವಿಶ್ಲೇಷಕ ತೆರೆಯಿರಿ",ph:"ಎಸ್‌ಎಂಎಸ್, ವಾಟ್ಸಾಪ್ ಸಂದೇಶ, ಇಮೇಲ್ ಅಥವಾ ಕರೆಯ ಪಠ್ಯವನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ…",analyze:"ಸಂದೇಶ ವಿಶ್ಲೇಷಿಸಿ",clear:"ಅಳಿಸಿ",mic:"🎤 ಮಾತನಾಡಿ",speak:"🔊 ಎಚ್ಚರಿಕೆ ಕೇಳಿ",score:"ಅಪಾಯದ ಅಂಕ",cat:"ವಂಚನೆಯ ವಿಧ",flags:"ಪತ್ತೆಯಾದ ಎಚ್ಚರಿಕೆ ಸೂಚನೆಗಳು",why:"ಇದರ ಅರ್ಥ",do:"ನೀವು ಏನು ಮಾಡಬೇಕು",dont:"ನೀವು ಏನು ಮಾಡಬಾರದು",stop:"ನಿಲ್ಲಿ! ಹಣ ಕಳುಹಿಸಬೇಡಿ, ಒಟಿಪಿ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ, ಸಂಶಯಾಸ್ಪದ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ, ರಿಮೋಟ್ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ. ನಂಬಿಕಸ್ಥರಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",samples:"ಮಾದರಿ ಸಂದೇಶ ಪ್ರಯತ್ನಿಸಿ",lv:{LOW:"ಕಡಿಮೆ ಅಪಾಯ",MEDIUM:"ಸಂಶಯಾಸ್ಪದ – ಮಧ್ಯಮ ಅಪಾಯ",HIGH:"ಹೆಚ್ಚಿನ ಅಪಾಯ"},empty:"ಮೊದಲು ಸಂದೇಶ ನಮೂದಿಸಿ.",none:"ವಂಚನೆಯ ಸೂಚನೆ ಕಂಡುಬಂದಿಲ್ಲ",ciT:"ವಿಶ್ವಾಸಾರ್ಹ ವಲಯ",ciD:"ನಂಬಿಕಸ್ಥ ಕುಟುಂಬ ಸದಸ್ಯರನ್ನು ಸೇರಿಸಿ. ಅಪಾಯಕಾರಿ ಸಂದೇಶ ಬಂದಾಗ ಅವರಿಗೆ ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಿ.",name:"ಹೆಸರು",phone:"ಫೋನ್ ಸಂಖ್ಯೆ (ದೇಶ ಕೋಡ್ ಸಹಿತ)",add:"ಸಂಪರ್ಕ ಸೇರಿಸಿ",saved:"ಉಳಿಸಿದ ಸಂಪರ್ಕಗಳು",noc:"ಇನ್ನೂ ಸಂಪರ್ಕಗಳಿಲ್ಲ.",alert:"ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಿ",pick:"ಸಂಪರ್ಕವನ್ನು ಆಯ್ಕೆಮಾಡಿ",sent:"ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಎಚ್ಚರಿಕೆ ತೆರೆಯಲಾಗಿದೆ.",del:"ತೆಗೆಯಿರಿ",last:"ಕೊನೆಯ ಸಂದೇಶ",foot:"ಹ್ಯಾಕಥಾನ್ ಮಾದರಿ. ಸೈಬರ್ ಸಹಾಯವಾಣಿ: 1930 · cybercrime.gov.in",D:{HIGH:["ಉತ್ತರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ, ಕರೆ ಕಟ್ ಮಾಡಿ.","ಸೈಬರ್ ಸಹಾಯವಾಣಿ 1930 ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ cybercrime.gov.in ನಲ್ಲಿ ದೂರು ನೀಡಿ.","ಈ ಸಂದೇಶವನ್ನು ಕುಟುಂಬದವರಿಗೆ ತೋರಿಸಿ."],MEDIUM:["ಅಧಿಕೃತ ಆ್ಯಪ್ ಅಥವಾ ಕಾರ್ಡ್‌ನಲ್ಲಿರುವ ನಂಬರ್ ಮೂಲಕ ಪರಿಶೀಲಿಸಿ.","ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಮೊದಲು ಕುಟುಂಬದವರನ್ನು ಕೇಳಿ."],LOW:["ಎಚ್ಚರದಿಂದಿರಿ. ಸಂದೇಹವಿದ್ದರೆ ನಂಬಿಕಸ್ಥರನ್ನು ಕೇಳಿ."]},N:["ಹಣ ಕಳುಹಿಸಬೇಡಿ; ಒಟಿಪಿ, ಪಿನ್, ಸಿವಿವಿ ಹಂಚಬೇಡಿ.","ಅಪರಿಚಿತರ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಬೇಡಿ, ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ.","ಪೊಲೀಸ್ ಎಂದು ಹೇಳುವವರ ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ ಇರಬೇಡಿ."],E:{HIGH:"ಈ ಸಂದೇಶ ಭಯ ಮತ್ತು ತುರ್ತು ಬಳಸಿ, ನಿಜವಾದ ಬ್ಯಾಂಕ್ ಅಥವಾ ಪೊಲೀಸರು ಎಂದಿಗೂ ಕೇಳದ ಬೇಡಿಕೆ ಇಡುತ್ತದೆ.",MEDIUM:"ಈ ಸಂದೇಶದ ಕೆಲವು ಭಾಗ ಸಂಶಯಾಸ್ಪದವಾಗಿದೆ. ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",LOW:"ಬಲವಾದ ವಂಚನೆ ಸೂಚನೆ ಇಲ್ಲ, ಆದರೂ ಪರಿಶೀಲಿಸದವರಿಗೆ ಒಟಿಪಿ ಅಥವಾ ಹಣ ನೀಡಬೇಡಿ."}},
+hi:{tag:"आपका डिजिटल सुरक्षा कवच।",home:"होम",an:"स्कैम विश्लेषक",ci:"भरोसेमंद सर्कल",cta:"संदिग्ध संदेश जांचें",wt:"हर कॉल और संदेश के लिए एक कवच",wd:"स्कैम कवच संदेश की बात पढ़ता है, सिर्फ़ नंबर नहीं, और पैसे खोने से पहले आपकी भाषा में चेतावनी देता है।",s1:"जांचे गए संदेश",s2:"पकड़े गए स्कैम",s3:"सुरक्षित उपयोगकर्ता",s4:"ट्रस्टेड सर्कल अलर्ट",how:"यह आपको कैसे बचाता है",h:["पहचान","धमकी, लिंक, ओटीपी या पैसे की मांग जैसे संदिग्ध संकेत पकड़ता है।","विश्लेषण","AI-शैली का संदर्भ विश्लेषण पूरी बातचीत को समझता है।","सुरक्षा","साफ़ चेतावनी, आवाज़ में, और परिवार को अलर्ट।"],types:"आम स्कैम के प्रकार",open:"स्कैम विश्लेषक खोलें",ph:"एसएमएस, व्हाट्सऐप संदेश, ईमेल या कॉल का पाठ यहां चिपकाएं…",analyze:"संदेश जांचें",clear:"साफ़ करें",mic:"🎤 बोलें",speak:"🔊 चेतावनी सुनें",score:"जोखिम स्कोर",cat:"स्कैम की श्रेणी",flags:"पाए गए खतरे के संकेत",why:"इसका मतलब",do:"आपको क्या करना चाहिए",dont:"आपको क्या नहीं करना चाहिए",stop:"रुकिए! पैसे ट्रांसफर न करें, ओटीपी साझा न करें, संदिग्ध लिंक पर क्लिक न करें, रिमोट-एक्सेस ऐप इंस्टॉल न करें। किसी भरोसेमंद व्यक्ति से जांच करें।",samples:"नमूना संदेश आज़माएं",lv:{LOW:"कम जोखिम",MEDIUM:"संदिग्ध – मध्यम जोखिम",HIGH:"उच्च जोखिम"},empty:"पहले संदेश लिखें या चिपकाएं।",none:"कोई स्कैम संकेत नहीं मिला",ciT:"भरोसेमंद सर्कल",ciD:"अपने भरोसेमंद परिवारजन जोड़ें। खतरनाक संदेश मिलने पर उन्हें अलर्ट भेजें।",name:"नाम",phone:"फ़ोन नंबर (देश कोड सहित)",add:"संपर्क जोड़ें",saved:"सहेजे गए संपर्क",noc:"अभी कोई संपर्क नहीं।",alert:"अलर्ट भेजें",pick:"संपर्क चुनने के लिए टैप करें",sent:"व्हाट्सऐप में अलर्ट खुल गया।",del:"हटाएं",last:"आखिरी संदेश",foot:"हैकाथॉन प्रोटोटाइप। साइबर हेल्पलाइन: 1930 · cybercrime.gov.in",D:{HIGH:["जवाब देना बंद करें और कॉल काटें।","साइबर हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।","यह संदेश अपने परिवार को दिखाएं।"],MEDIUM:["आधिकारिक ऐप या कार्ड पर छपे नंबर से जांच करें।","कोई कदम उठाने से पहले परिवार से पूछें।"],LOW:["सावधान रहें। शक हो तो भरोसेमंद व्यक्ति से पूछें।"]},N:["पैसे न भेजें; ओटीपी, पिन, सीवीवी साझा न करें।","अनजान लिंक पर क्लिक या ऐप इंस्टॉल न करें।","पुलिस बताने वाले के साथ वीडियो कॉल पर न रहें।"],E:{HIGH:"यह संदेश डर और जल्दबाज़ी का इस्तेमाल करता है और ऐसी मांग करता है जो असली बैंक या पुलिस कभी नहीं करती।",MEDIUM:"इस संदेश के कुछ हिस्से संदिग्ध हैं। कदम उठाने से पहले जांच लें।",LOW:"कोई मजबूत स्कैम संकेत नहीं मिला, फिर भी बिना जांचे किसी को ओटीपी या पैसे न दें।"}}};
+const R=[
+["arrest","👮",30,/digital arrest|arrest warrant|\bcbi\b|police|court|narcotics|customs officer|ಬಂಧ|ಪೊಲೀಸ್|ನ್ಯಾಯಾಲಯ|सीबीआई|गिरफ्तार|पुलिस|अरेस्ट/i,{en:"Digital arrest / fake police or government",kn:"ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ / ನಕಲಿ ಪೊಲೀಸ್",hi:"डिजिटल अरेस्ट / फर्जी पुलिस"}],
+["otp","🔑",28,/\botp\b|\bcvv\b|\bpin\b|ಒಟಿಪಿ|ओटीपी/i,{en:"OTP / PIN request",kn:"ಒಟಿಪಿ / ಪಿನ್ ಕೇಳುವುದು",hi:"ओटीपी / पिन की मांग"}],
+["kyc","🪪",25,/kyc|ಕೆವೈಸಿ|केवाईसी|pan card|aadhaar|ಆಧಾರ್|आधार/i,{en:"KYC update fraud",kn:"ಕೆವೈಸಿ ವಂಚನೆ",hi:"केवाईसी धोखाधड़ी"}],
+["upi","💸",22,/refund|cashback|collect request|upi|ರಿಫಂಡ್|ಯುಪಿಐ|रिफंड|यूपीआई/i,{en:"UPI refund scam",kn:"ಯುಪಿಐ ರಿಫಂಡ್ ವಂಚನೆ",hi:"यूपीआई रिफंड स्कैम"}],
+["remote","🖥️",30,/anydesk|teamviewer|quicksupport|screen ?share|install .*app|\.apk|ಆನ್‌?ಡೆಸ್ಕ್|एनीडेस्क|ऐप इंस्टॉल/i,{en:"Remote-access app request",kn:"ರಿಮೋಟ್ ಆ್ಯಪ್ ಕೇಳುವುದು",hi:"रिमोट ऐप की मांग"}],
+["job","💼",22,/job offer|work from home|part.?time|earn .{0,20}(daily|per day)|ಉದ್ಯೋಗ|ಮನೆಯಿಂದ|नौकरी|घर बैठे/i,{en:"Fake job offer",kn:"ನಕಲಿ ಉದ್ಯೋಗ ಆಫರ್",hi:"फर्जी नौकरी का ऑफर"}],
+["lottery","🎁",28,/lottery|lucky draw|you (have )?won|prize|ಲಾಟರಿ|ಬಹುಮಾನ|ಗೆದ್ದಿದ್ದೀರಿ|लॉटरी|इनाम|जीत/i,{en:"Lottery / prize scam",kn:"ಲಾಟರಿ / ಬಹುಮಾನ ವಂಚನೆ",hi:"लॉटरी / इनाम स्कैम"}],
+["invest","📈",25,/invest|guaranteed return|double your|crypto|trading tips|ಹೂಡಿಕೆ|ನಿಶ್ಚಿತ ಲಾಭ|निवेश|गारंटीड/i,{en:"Investment scam",kn:"ಹೂಡಿಕೆ ವಂಚನೆ",hi:"निवेश स्कैम"}],
+["fee","🧾",22,/processing fee|registration fee|customs duty|pay .{0,25}(release|claim)|advance|ಶುಲ್ಕ|ಮುಂಗಡ|शुल्क|अग्रिम|फीस/i,{en:"Advance fee fraud",kn:"ಮುಂಗಡ ಶುಲ್ಕ ವಂಚನೆ",hi:"अग्रिम शुल्क धोखाधड़ी"}],
+["link","🔗",18,/https?:\/\/|bit\.ly|tinyurl|www\./i,{en:"Suspicious link",kn:"ಸಂಶಯಾಸ್ಪದ ಲಿಂಕ್",hi:"संदिग्ध लिंक"}],
+["suspend","🚫",20,/suspend|blocked|deactivat|will be closed|expire|ಸ್ಥಗಿತ|ನಿರ್ಬಂಧ|ಬ್ಲಾಕ್|बंद हो|ब्लॉक|निलंबित/i,{en:"Account suspension threat",kn:"ಖಾತೆ ಸ್ಥಗಿತ ಬೆದರಿಕೆ",hi:"खाता बंद होने की धमकी"}],
+["press","⏰",15,/urgent|immediately|within \d+ ?(hour|min)|last chance|don.t tell|do not tell|ತುರ್ತು|ತಕ್ಷಣ|ಯಾರಿಗೂ ಹೇಳ|तुरंत|जल्दी|किसी को न बता|अभी/i,{en:"Fear, urgency or secrecy pressure",kn:"ಭಯ / ತುರ್ತು ಒತ್ತಡ",hi:"डर / जल्दबाज़ी का दबाव"}],
+["money","💰",25,/transfer|send (me )?(the )?(money|rs|₹|amount)|pay (now|rs|₹)|₹ ?\d|\brs\.? ?\d|rupees|account number|ಹಣ ಕಳುಹಿಸ|ಹಣ ಹಾಕ|ಟ್ರಾನ್ಸ್‌?ಫರ್|ರೂಪಾಯಿ|पैसे (भेज|ट्रांसफर|जमा)|ट्रांसफर|रुपये|रुपए|राशि/i,{en:"Urgent money transfer demand",kn:"ತುರ್ತು ಹಣ ವರ್ಗಾವಣೆ ಬೇಡಿಕೆ",hi:"पैसे ट्रांसफर की मांग"}],
+["imp","🏛️",12,/\b(?:rbi|sbi|hdfc|icici|bank|customer care|income tax|officer|police|court|department|ministry|trai|telecom|amazon|paytm)\b|ಬ್ಯಾಂಕ್|ಅಧಿಕಾರಿ|ಇಲಾಖೆ|बैंक|अधिकारी|विभाग/i,{en:"Impersonation of bank or government",kn:"ಬ್ಯಾಂಕ್ / ಸರ್ಕಾರದ ಸೋಗು",hi:"बैंक / सरकार का रूप धरना"}],
+["emerg","🚑",22,/in trouble|accident|hospital|\bbail\b|your (son|daughter|relative)|ಅಪಘಾತ|ಆಸ್ಪತ್ರೆ|ಜಾಮೀನು|दुर्घटना|अस्पताल|जमानत|एक्सीडेंट/i,{en:"Family emergency scam",kn:"ಕುಟುಂಬ ತುರ್ತು ವಂಚನೆ",hi:"परिवार में इमरजेंसी स्कैम"}]];
+const S={en:["Dear customer, your SBI account will be blocked today. Update KYC immediately: http://sbi-kyc-verify.in and share the OTP.","This is CBI. A parcel in your name has drugs. You are under digital arrest. Stay on video call and transfer Rs 80,000 immediately. Do not tell anyone.","Hi Amma, I will reach home by 7 pm. Please keep dinner ready."],kn:["ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇಂದು ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ. ತಕ್ಷಣ ಕೆವೈಸಿ ಅಪ್ಡೇಟ್ ಮಾಡಿ ಮತ್ತು ಒಟಿಪಿ ಹಂಚಿಕೊಳ್ಳಿ.","ನೀವು ₹25 ಲಕ್ಷ ಲಾಟರಿ ಗೆದ್ದಿದ್ದೀರಿ! ಬಹುಮಾನ ಪಡೆಯಲು ಮುಂಗಡ ಶುಲ್ಕ ಕಳುಹಿಸಿ.","ನಾಳೆ ಸಂಜೆ ಮನೆಗೆ ಬರುತ್ತೇನೆ. ಊಟ ಸಿದ್ಧವಾಗಿಡಿ."],hi:["आपका खाता आज ब्लॉक हो जाएगा। तुरंत केवाईसी अपडेट करें और ओटीपी बताएं।","मैं पुलिस अधिकारी बोल रहा हूं। आप डिजिटल अरेस्ट में हैं। एनीडेस्क ऐप इंस्टॉल करें और किसी को न बताएं।","घर बैठे रोज़ 5000 कमाएं! पार्ट टाइम नौकरी, रजिस्ट्रेशन फीस भेजें।"]};
+const VL={en:"en-IN",kn:"kn-IN",hi:"hi-IN"};
+let lang="en",view="home",msg="",res=null,sel=-1,note="";
+const $=s=>document.querySelector(s),t=k=>L[lang][k];
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let st=ld("sk_stats",[12840,3112,9560,418]),contacts=ld("sk_contacts",[]);
+try{lang=localStorage.getItem("sk_lang")||"en"}catch(e){}
+function analyze(text){
+const hits=R.filter(r=>r[3].test(text)),ids=hits.map(r=>r[0]);
+const has=a=>a.some(x=>ids.includes(x));
+/* A keyword alone is only a topic. A scam needs a DEMAND (share/send/click/pay...) or PRESSURE (urgent/blocked/arrest...) */
+const ask=/\b(share|send|tell|give|provide|enter|click|install|download|pay|transfer|update|verify|forward|reply|dial|deposit|submit)\b|ಹಂಚಿ|ಕಳುಹಿಸ|ಹೇಳಿ|ಕ್ಲಿಕ್|ಇನ್‌?ಸ್ಟಾಲ್|ಪಾವತಿ|ನೀಡಿ|ಹಾಕಿ|ಅಪ್ಡೇಟ್|ಅಪ್‌ಡೇಟ್|बताएं|बताइए|बताओ|भेजें|भेजिए|भेजो|शेयर|क्लिक|इंस्टॉल|भुगतान|डालें|दीजिए|अपडेट|जमा/i.test(text);
+const warn=/(do not|never|don.t|dont) (share|disclose|give|tell)|ಹಂಚಬೇಡಿ|ಹಂಚಿಕೊಳ್ಳಬೇಡಿ|साझा न करें|शेयर न करें/i.test(text);
+const demand=ask&&!(warn&&!has(["link","remote"]));
+const pressure=has(["press","suspend","arrest","emerg"]);
+const strong=["arrest","remote","lottery","fee","invest","job","emerg"];
+let sc=0;
+hits.forEach(r=>{sc+=r[2]*(strong.includes(r[0])||demand?1.25:.3)});
+sc=Math.round(sc);
+if(demand&&pressure&&hits.length>1)sc+=20;
+if(hits.length>=3&&(demand||pressure))sc+=10;
+if((demand||pressure)&&has(["arrest","remote"]))sc=Math.max(sc,75);
+if(demand&&ids.includes("otp")&&hits.length>1)sc=Math.max(sc,65);
+if(!demand&&!pressure)sc=Math.min(sc,34);
+if(text.trim().split(/\s+/).length<5&&!demand)sc=Math.min(sc,15);
+sc=Math.min(100,sc);
+const lv=sc>=55?"HIGH":sc>=25?"MEDIUM":"LOW";
+const top=[...hits].sort((a,b)=>b[2]-a[2])[0];
+return{sc,lv,hits,top}}
+
+/* ===== SENDER / CONTACT CHECK ===== */
+const SL={en:{sec:"Sender & contact check",lbl:"Sender's number, email, UPI ID or SMS sender name (optional)",ph:"e.g. +92 300 1234567 · help@sbi-kyc.in · refund@okaxis · VK-SBIBNK",ty:{phone:"Phone number",email:"Email",upi:"UPI ID",link:"Link",hdr:"SMS sender ID",unk:"Contact"},okf:"No red flags in the format of this contact",fm:"found inside the message",msgSc:"Message",sndSc:"Contact",Eo:{LOW:"No red flags in this contact's format. That does not prove it is safe, so verify before you trust it.",MEDIUM:"This contact has suspicious signs. Verify through an official number before you respond.",HIGH:"This contact matches patterns used by scammers. Do not reply, pay or share anything."},disc:"Offline format check: it cannot tell who truly owns a number. Always verify using the number on your bank card or the official website.",rpt:"🚩 Report contact as scam",repd:"Saved to your reported list on this device.",
+F:{frn:"Foreign number – Indian banks, police and courts do not call from abroad",len:"Number length is not valid",inv:"Not a valid Indian mobile number",pat:"Fake-looking number pattern (repeated or sequential digits)",tm:"Telemarketing series (140) – not a bank's personal call",free:"Free email service – real banks and government offices use their own domain",look:"Look-alike of a real bank or government website",digsub:"Letters swapped with digits to copy a real brand",tld:"Risky website ending often used in scams",puny:"Disguised web address (special characters)",hyph:"Long address with many hyphens, typical of fake sites",short:"Shortened link hides the real website",ip:"Link goes to a raw IP address, not a real website name",http:"Link is not secure (http)",uh:"Unknown UPI handle",bait:"Name uses bait words (refund, support, KYC, prize…)",mm:"Message claims to be a bank or government, but comes from a personal number, free email or personal UPI ID",rep:"You reported this contact earlier",unk:"Could not recognise this as a phone, email, UPI ID or link"}},
+kn:{sec:"ಕಳುಹಿಸಿದವರ / ಸಂಪರ್ಕ ಪರಿಶೀಲನೆ",lbl:"ಕಳುಹಿಸಿದವರ ಸಂಖ್ಯೆ, ಇಮೇಲ್, UPI ಅಥವಾ SMS ಹೆಸರು (ಐಚ್ಛಿಕ)",ph:"ಉದಾ: +92 300 1234567 · help@sbi-kyc.in · refund@okaxis · VK-SBIBNK",ty:{phone:"ಫೋನ್ ಸಂಖ್ಯೆ",email:"ಇಮೇಲ್",upi:"UPI ಐಡಿ",link:"ಲಿಂಕ್",hdr:"SMS ಕಳುಹಿಸಿದವರ ಐಡಿ",unk:"ಸಂಪರ್ಕ"},okf:"ಈ ಸಂಪರ್ಕದ ರೂಪದಲ್ಲಿ ಅನುಮಾನದ ಸೂಚನೆ ಇಲ್ಲ",fm:"ಸಂದೇಶದೊಳಗೆ ಸಿಕ್ಕಿದೆ",msgSc:"ಸಂದೇಶ",sndSc:"ಸಂಪರ್ಕ",Eo:{LOW:"ಈ ಸಂಪರ್ಕದ ರೂಪದಲ್ಲಿ ಅನುಮಾನದ ಸೂಚನೆ ಇಲ್ಲ. ಆದರೆ ಇದು ಸುರಕ್ಷಿತ ಎಂದು ಅರ್ಥವಲ್ಲ – ನಂಬುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",MEDIUM:"ಈ ಸಂಪರ್ಕದಲ್ಲಿ ಸಂಶಯಾಸ್ಪದ ಲಕ್ಷಣಗಳಿವೆ. ಉತ್ತರಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಸಂಖ್ಯೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",HIGH:"ಈ ಸಂಪರ್ಕ ವಂಚಕರು ಬಳಸುವ ಮಾದರಿಗೆ ಹೊಂದುತ್ತದೆ. ಉತ್ತರಿಸಬೇಡಿ, ಹಣ ಕೊಡಬೇಡಿ, ಏನನ್ನೂ ಹಂಚಬೇಡಿ."},disc:"ಇದು ಆಫ್‌ಲೈನ್ ರೂಪ ಪರಿಶೀಲನೆ; ಸಂಖ್ಯೆಯ ನಿಜವಾದ ಮಾಲೀಕರನ್ನು ತಿಳಿಯಲಾಗದು. ಬ್ಯಾಂಕ್ ಕಾರ್ಡ್ ಅಥವಾ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನ ಸಂಖ್ಯೆಯಿಂದ ಪರಿಶೀಲಿಸಿ.",rpt:"🚩 ಸಂಪರ್ಕವನ್ನು ವಂಚನೆ ಎಂದು ವರದಿ ಮಾಡಿ",repd:"ಈ ಸಾಧನದಲ್ಲಿ ನಿಮ್ಮ ವರದಿ ಪಟ್ಟಿಗೆ ಉಳಿಸಲಾಗಿದೆ.",
+F:{frn:"ವಿದೇಶಿ ಸಂಖ್ಯೆ – ಭಾರತೀಯ ಬ್ಯಾಂಕ್, ಪೊಲೀಸ್, ನ್ಯಾಯಾಲಯ ವಿದೇಶದಿಂದ ಕರೆ ಮಾಡುವುದಿಲ್ಲ",len:"ಸಂಖ್ಯೆಯ ಉದ್ದ ಸರಿಯಿಲ್ಲ",inv:"ಮಾನ್ಯ ಭಾರತೀಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಅಲ್ಲ",pat:"ನಕಲಿ ಎನಿಸುವ ಸಂಖ್ಯೆ ಮಾದರಿ (ಪುನರಾವರ್ತಿತ ಅಥವಾ ಕ್ರಮಾಂಕ ಅಂಕೆಗಳು)",tm:"ಟೆಲಿಮಾರ್ಕೆಟಿಂಗ್ ಸರಣಿ (140) – ಬ್ಯಾಂಕಿನ ವೈಯಕ್ತಿಕ ಕರೆ ಅಲ್ಲ",free:"ಉಚಿತ ಇಮೇಲ್ ಸೇವೆ – ನಿಜವಾದ ಬ್ಯಾಂಕ್/ಸರ್ಕಾರಿ ಕಚೇರಿಗಳು ತಮ್ಮದೇ ಡೊಮೇನ್ ಬಳಸುತ್ತವೆ",look:"ನಿಜವಾದ ಬ್ಯಾಂಕ್ ಅಥವಾ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್‌ನ ನಕಲಿ ರೂಪ",digsub:"ನಿಜವಾದ ಬ್ರಾಂಡ್ ಅನುಕರಿಸಲು ಅಕ್ಷರಗಳ ಬದಲು ಅಂಕೆಗಳು",tld:"ವಂಚನೆಗಳಲ್ಲಿ ಹೆಚ್ಚು ಬಳಕೆಯಾಗುವ ಅಪಾಯಕಾರಿ ವೆಬ್ ಅಂತ್ಯ",puny:"ಮರೆಮಾಚಿದ ವೆಬ್ ವಿಳಾಸ (ವಿಶೇಷ ಅಕ್ಷರಗಳು)",hyph:"ಹಲವು ಹೈಫನ್‌ಗಳ ಉದ್ದ ವಿಳಾಸ – ನಕಲಿ ಸೈಟ್‌ಗಳ ಲಕ್ಷಣ",short:"ಚಿಕ್ಕ ಲಿಂಕ್ ನಿಜವಾದ ವೆಬ್‌ಸೈಟ್ ಮರೆಮಾಡುತ್ತದೆ",ip:"ಲಿಂಕ್ ಹೆಸರಿಲ್ಲದ IP ವಿಳಾಸಕ್ಕೆ ಹೋಗುತ್ತದೆ",http:"ಲಿಂಕ್ ಸುರಕ್ಷಿತವಲ್ಲ (http)",uh:"ಅಪರಿಚಿತ UPI ಹ್ಯಾಂಡಲ್",bait:"ಹೆಸರಿನಲ್ಲಿ ಆಮಿಷದ ಪದಗಳು (ರಿಫಂಡ್, ಸಪೋರ್ಟ್, KYC, ಬಹುಮಾನ…)",mm:"ಸಂದೇಶ ಬ್ಯಾಂಕ್/ಸರ್ಕಾರದ ಹೆಸರಿನಲ್ಲಿದೆ, ಆದರೆ ವೈಯಕ್ತಿಕ ನಂಬರ್, ಉಚಿತ ಇಮೇಲ್ ಅಥವಾ ವೈಯಕ್ತಿಕ UPI ಯಿಂದ ಬಂದಿದೆ",rep:"ನೀವು ಈ ಸಂಪರ್ಕವನ್ನು ಮೊದಲು ವರದಿ ಮಾಡಿದ್ದೀರಿ",unk:"ಇದು ಫೋನ್, ಇಮೇಲ್, UPI ಅಥವಾ ಲಿಂಕ್ ಎಂದು ಗುರುತಿಸಲಾಗಲಿಲ್ಲ"}},
+hi:{sec:"भेजने वाले / संपर्क की जांच",lbl:"भेजने वाले का नंबर, ईमेल, UPI ID या SMS नाम (वैकल्पिक)",ph:"जैसे: +92 300 1234567 · help@sbi-kyc.in · refund@okaxis · VK-SBIBNK",ty:{phone:"फ़ोन नंबर",email:"ईमेल",upi:"UPI ID",link:"लिंक",hdr:"SMS भेजने वाले की ID",unk:"संपर्क"},okf:"इस संपर्क के रूप में कोई संदिग्ध संकेत नहीं",fm:"संदेश के अंदर मिला",msgSc:"संदेश",sndSc:"संपर्क",Eo:{LOW:"इस संपर्क के रूप में कोई संदिग्ध संकेत नहीं। इसका मतलब सुरक्षित होना नहीं है – भरोसा करने से पहले जांचें।",MEDIUM:"इस संपर्क में संदिग्ध संकेत हैं। जवाब देने से पहले आधिकारिक नंबर से जांचें।",HIGH:"यह संपर्क ठगों के इस्तेमाल किए पैटर्न से मेल खाता है। जवाब न दें, पैसे न दें, कुछ साझा न करें।"},disc:"यह ऑफ़लाइन रूप-जांच है; यह नहीं बता सकती कि नंबर का असली मालिक कौन है। बैंक कार्ड या आधिकारिक वेबसाइट के नंबर से ही जांचें।",rpt:"🚩 संपर्क को स्कैम रिपोर्ट करें",repd:"इस डिवाइस पर आपकी रिपोर्ट सूची में सहेजा गया।",
+F:{frn:"विदेशी नंबर – भारतीय बैंक, पुलिस या अदालत विदेश से कॉल नहीं करते",len:"नंबर की लंबाई सही नहीं है",inv:"मान्य भारतीय मोबाइल नंबर नहीं है",pat:"नकली जैसा पैटर्न (दोहराए या क्रमवार अंक)",tm:"टेलीमार्केटिंग सीरीज़ (140) – बैंक की निजी कॉल नहीं",free:"फ्री ईमेल सेवा – असली बैंक/सरकारी दफ़्तर अपना डोमेन इस्तेमाल करते हैं",look:"असली बैंक या सरकारी वेबसाइट जैसा दिखने वाला नकली पता",digsub:"असली ब्रांड की नकल के लिए अक्षरों की जगह अंक",tld:"स्कैम में अक्सर इस्तेमाल होने वाला जोखिम भरा वेब अंत",puny:"छिपा हुआ वेब पता (विशेष अक्षर)",hyph:"कई हाइफ़न वाला लंबा पता – नकली साइट की पहचान",short:"छोटा लिंक असली वेबसाइट छिपाता है",ip:"लिंक नाम की जगह सीधे IP पते पर जाता है",http:"लिंक सुरक्षित नहीं है (http)",uh:"अज्ञात UPI हैंडल",bait:"नाम में लालच वाले शब्द (रिफंड, सपोर्ट, KYC, इनाम…)",mm:"संदेश बैंक/सरकार बनकर आया है, पर निजी नंबर, फ्री ईमेल या निजी UPI से आया है",rep:"आपने यह संपर्क पहले रिपोर्ट किया था",unk:"इसे फ़ोन, ईमेल, UPI या लिंक के रूप में पहचाना नहीं जा सका"}}};
+const SS=["+92 301 5550123","+91 98860 44123","lucky.prize@paytm"];
+const TI={phone:"📱",email:"✉️",upi:"💸",link:"🔗",hdr:"🏷️",unk:"❔"};
+const FREE=["gmail.com","yahoo.com","yahoo.in","ymail.com","outlook.com","hotmail.com","live.com","rediffmail.com","proton.me","protonmail.com","icloud.com","aol.com","zoho.com","mail.com","gmx.com"];
+const OD={sbi:["sbi.co.in","onlinesbi.sbi","sbicard.com","sbilife.co.in"],hdfc:["hdfcbank.com","hdfc.com","hdfclife.com"],icici:["icicibank.com","icici.com","icicilombard.com","iciciprulife.com"],axisbank:["axisbank.com"],kotak:["kotak.com"],pnb:["pnbindia.in"],paytm:["paytm.com","paytmbank.com"],phonepe:["phonepe.com"],amazon:["amazon.in","amazon.com"],flipkart:["flipkart.com"],rbi:["rbi.org.in"],irctc:["irctc.co.in"],uidai:["uidai.gov.in"],aadhaar:["uidai.gov.in"],epfo:["epfindia.gov.in"],npci:["npci.org.in"]};
+const UH="okaxis oksbi okhdfcbank okicici ybl ibl axl paytm apl upi sbi hdfcbank icici axisbank pnb boi cnrb kotak barodampay aubank federal idfcfirst indus yesbank rbl ippb airtel jio fbl freecharge ikwik waicici wahdfcbank waaxis wasbi abfspay dbs hsbc psb unionbank uboi okbizaxis".split(" ");
+const BAIT=/refund|support|care|help|kyc|reward|prize|lottery|cashback|official|verify|rbi|police|cbi|bank|loan|offer|claim|winner|lucky|customer|service/i;
+const TLD=/\.(xyz|top|click|link|icu|vip|live|shop|online|site|club|work|buzz|rest|cfd|sbs|monster|cyou|loan|win|bid|gq|tk|ml|cf|ga)$/;
+const SH=["bit.ly","tinyurl.com","t.co","goo.gl","cutt.ly","is.gd","rb.gy","shorturl.at","tiny.cc","ow.ly","rebrand.ly","s.id","t.ly"];
+const PTS={frn:30,len:25,inv:20,pat:25,tm:15,free:10,look:45,digsub:30,tld:20,puny:35,hyph:15,short:25,ip:35,http:10,uh:20,bait:25,mm:25,rep:60,unk:10};
+let snd="",rep=ld("sk_reported",[]);
+const hasK=(h,k)=>k.length<=3?new RegExp("(^|[^a-z])"+k).test(h):h.includes(k);
+function domFlags(h,fl){
+h=h.toLowerCase().replace(/^www\./,"");let ok=/\.(gov|nic)\.in$/.test(h)||/\.gov$/.test(h);
+for(const k in OD)if(OD[k].some(o=>h==o||h.endsWith("."+o)))ok=true;
+if(!ok){let look=false;for(const k in OD)if(hasK(h,k))look=true;
+const n=h.replace(/0/g,"o").replace(/5/g,"s").replace(/3/g,"e"),n1=n.replace(/1/g,"i"),n2=n.replace(/1/g,"l");
+for(const k in OD)if(!hasK(h,k)&&(hasK(n1,k)||hasK(n2,k))){fl.push("digsub");break}
+if(/(^|[.\-])(gov|police|cbi|court|incometax|customs)/.test(h))look=true;
+if(look)fl.push("look")}
+if(TLD.test(h))fl.push("tld");
+if(/(^|\.)xn--/.test(h))fl.push("puny");
+if((h.match(/-/g)||[]).length>=2||h.length>30)fl.push("hyph");
+if(SH.includes(h))fl.push("short");
+if(/^\d+\.\d+\.\d+\.\d+$/.test(h))fl.push("ip");
+return ok}
+function seq(s){for(let i=0;i+5<=s.length;i++){let a=1,d=1;for(let j=i+1;j<i+5;j++){if(+s[j]!=+s[j-1]+1)a=0;if(+s[j]!=+s[j-1]-1)d=0}if(a||d)return true}return false}
+function phoneScan(raw,fl){
+let d=raw.replace(/[^\d+]/g,"");if(d.startsWith("00"))d="+"+d.slice(2);
+let nat=d,frn=false,mob=false;
+if(d.startsWith("+")){if(d.startsWith("+91"))nat=d.slice(3);else{frn=true;nat=d.slice(1)}}
+else if(d.length==12&&d.startsWith("91"))nat=d.slice(2);
+else if(d.length==11&&d[0]=="0")nat=d.slice(1);
+if(frn){fl.push("frn");if(nat.length<8||nat.length>15)fl.push("len");return{nv:"+"+nat,mob:false}}
+if(/^(1800|1600)/.test(nat))return{nv:nat,mob:false};
+if(/^140/.test(nat)&&nat.length==10){fl.push("tm");return{nv:nat,mob:false}}
+if(nat.length!=10)fl.push("len");else if(!/^[6-9]/.test(nat))fl.push("inv");else mob=true;
+if(nat.length>=8&&(/(\d)\1{5,}/.test(nat)||seq(nat)||new Set(nat.split("")).size<=3))fl.push("pat");
+return{nv:nat,mob}}
+function scanContact(raw,org,src){
+raw=raw.trim().replace(/[.,;:!?)\]]+$/,"");const fl=[];let ty="unk",nv=raw.toLowerCase(),mob=false,free=false;
+if(/@/.test(raw)&&!/\s/.test(raw)){const [lo,dm]=raw.toLowerCase().split("@");
+if(dm.includes(".")){ty="email";if(FREE.includes(dm)){free=true;fl.push("free")}else domFlags(dm,fl)}
+else{ty="upi";if(!UH.includes(dm))fl.push("uh")}
+if(BAIT.test(lo))fl.push("bait")}
+else if(/^(https?:\/\/|www\.)/i.test(raw)||(/^[a-z0-9-]+(\.[a-z0-9-]+)+(\/|$)/i.test(raw)&&!/^[\d+\s().-]+$/.test(raw))){
+ty="link";const h=raw.replace(/^https?:\/\//i,"").split(/[\/?#:]/)[0];nv=h.toLowerCase();domFlags(h,fl);if(/^http:\/\//i.test(raw))fl.push("http")}
+else if(/^[+\d][\d\s().-]{6,}$/.test(raw)){ty="phone";const r=phoneScan(raw,fl);nv=r.nv;mob=r.mob}
+else if(/^[A-Za-z]{2}-[A-Za-z0-9]{3,8}$/.test(raw)||/^[A-Z]{4,9}$/.test(raw)){ty="hdr";nv=raw.toUpperCase()}
+else fl.push("unk");
+if(org&&((ty=="phone"&&(mob||fl.includes("frn")))||free||ty=="upi"))fl.push("mm");
+if(rep.includes(nv))fl.push("rep");
+const u=[...new Set(fl)];const sc=Math.min(100,u.reduce((a,f)=>a+(PTS[f]||0),0));
+return{ty,v:raw,nv,fl:u,sc,src}}
+function extract(text){
+const out=[];let t=text;const em=/[A-Za-z0-9._+\-]{2,}@[A-Za-z0-9.\-]{2,}/g,ur=/(?:https?:\/\/|www\.)[^\s<>"']+/gi,bd=/\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|in|net|org|xyz|top|click|link|info|online|site|co|app|vip|live|shop|icu|ly)\b(?:\/[^\s]*)?/gi,ph=/(?:\+|00)?\d[\d\s\-()]{8,}\d/g;
+(t.match(em)||[]).forEach(x=>out.push(x));t=t.replace(em," ");
+(t.match(ur)||[]).forEach(x=>out.push(x));t=t.replace(ur," ");
+(t.match(bd)||[]).forEach(x=>out.push(x));t=t.replace(bd," ");
+(t.match(ph)||[]).forEach(x=>{const n=x.replace(/\D/g,"").length;if(n>=10&&n<=13)out.push(x.trim())});
+return out}
+function scanAll(sender,text,org){
+const list=[],seen=new Set();
+const add=(r,s)=>{if(!r.trim()||list.length>=5)return;const c=scanContact(r,org,s);if(seen.has(c.nv))return;seen.add(c.nv);list.push(c)};
+sender.split(/[,;\n]+/).forEach(x=>add(x,"snd"));
+extract(text).slice(0,6).forEach(x=>add(x,"msg"));
+return list}
+function reportC(){const el=$("#msg"),se=$("#snd");if(el)msg=el.value;if(se)snd=se.value;
+(res&&res.cs||[]).forEach(c=>{if((c.src=="snd"||c.sc>=25)&&!rep.includes(c.nv))rep.push(c.nv)});sv("sk_reported",rep);note=SL[lang].repd;render()}
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function go(v){location.hash=v}
+function render(){
+document.documentElement.lang=lang;
+$("#nav").innerHTML=[["home","home"],["analyzer","an"],["circle","ci"]].map(([v,k])=>`<button class="${view==v?"on":""}" onclick="go('${v}')">${t(k)}</button>`).join("");
+$("#foot").textContent=t("foot");$("#lang").value=lang;
+const a=$("#app");
+if(view=="home")a.innerHTML=home();else if(view=="analyzer")a.innerHTML=analyzer();else a.innerHTML=circle();
+if(view=="analyzer"&&res)requestAnimationFrame(()=>requestAnimationFrame(()=>{const m=$(".meter i");if(m)m.style.width=res.sc+"%"}))}
+function home(){
+const h=t("h"),ic=["🔍","🧠","🛡️"];
+return`<section class="hero"><div><h1>${t("tag")}</h1><h2 style="font-size:22px;margin:0 0 8px">${t("wt")}</h2><p>${t("wd")}</p><button class="btn" onclick="go('analyzer')">${t("cta")}</button></div>
+<svg class="shield" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 57 12v19c0 16-11 26-25 30C18 57 7 47 7 31V12z" fill="#0fb5a6"/><path d="M32 9 51 16v15c0 12-8 20-19 24-11-4-19-12-19-24V16z" fill="#0b1f3a"/><path d="m22 32 7 7 14-15" stroke="#0fb5a6" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></section>
+<div class="grid">${["s1","s2","s3","s4"].map((k,i)=>`<div class="card stat"><b>${st[i].toLocaleString("en-IN")}</b>${t(k)}</div>`).join("")}</div>
+<h2>${t("how")}</h2><div class="grid">${[0,1,2].map(i=>`<div class="card"><div class="ic">${ic[i]}</div><h3>${i+1}. ${h[i*2]}</h3><p>${h[i*2+1]}</p></div>`).join("")}</div>
+<h2>${t("types")}</h2><div class="grid">${R.map(r=>`<div class="card"><div class="ic">${r[1]}</div><h3>${r[4][lang]}</h3></div>`).join("")}</div>
+<p style="text-align:center"><button class="btn alt" onclick="go('analyzer')">${t("open")}</button></p>`}
+function analyzer(){
+const Y=SL[lang],cl=s=>s>=55?"var(--red)":s>=25?"var(--amb)":"var(--grn)";
+const c=res?{LOW:"var(--grn)",MEDIUM:"var(--amb)",HIGH:"var(--red)"}[res.lv]:"";
+const ico=res?{LOW:"🟢",MEDIUM:"🟠",HIGH:"🔴"}[res.lv]:"";
+let out="";
+if(res){const X=L[lang],cs=res.cs||[];
+const ch=cs.length?`<h3 style="margin:18px 0 6px">📞 ${Y.sec}</h3>`+cs.map(k=>`<div class="card" style="margin:8px 0;padding:14px;border:2px solid ${cl(k.sc)}"><div>${TI[k.ty]} <b>${Y.ty[k.ty]}:</b> <span style="word-break:break-all">${esc(k.v)}</span> <span class="flag" style="--c:${cl(k.sc)}">${k.sc}/100</span>${k.src=="msg"?` <span class="flag" style="--c:var(--mut)">${Y.fm}</span>`:""}</div><div>${k.fl.length?k.fl.map(f=>`<span class="flag" style="--c:var(--red)">⚠️ ${Y.F[f]}</span>`).join(""):`<span class="flag" style="--c:var(--grn)">✅ ${Y.okf}</span>`}</div></div>`).join("")+`<p style="color:var(--mut);font-size:15px">${Y.disc}</p>`:"";
+out=`<div class="res" style="--c:${c}" role="status"><div class="big">${ico} ${res.sc}/100</div><strong>${X.lv[res.lv]}</strong>
+${cs.length&&!res.only?`<div style="color:var(--mut);font-size:16px">${Y.msgSc}: ${res.msc}/100 · ${Y.sndSc}: ${res.ssc}/100</div>`:""}
+<div class="meter" aria-hidden="true"><i></i></div>
+${res.lv=="HIGH"?`<div class="stop">⛔ ${X.stop}</div>`:""}
+${res.only?"":`<p><b>${X.cat}:</b> ${res.top?res.top[4][lang]:X.none}</p>
+<p><b>${X.flags}:</b><br>${res.hits.length?res.hits.map(r=>`<span class="flag">${r[1]} ${r[4][lang]}</span>`).join(""):X.none}</p>`}
+${ch}
+<p><b>${X.why}:</b> ${(res.only?Y.Eo:X.E)[res.lv]}</p>
+<div class="cols"><div><b>✅ ${X.do}</b><ul>${X.D[res.lv].map(i=>`<li>${i}</li>`).join("")}</ul></div><div><b>🚫 ${X.dont}</b><ul>${X.N.map(i=>`<li>${i}</li>`).join("")}</ul></div></div>
+<div class="row"><button class="btn" onclick="speak()">${X.speak}</button>${res.lv!="LOW"?`<button class="btn red" onclick="go('circle')">${X.alert} →</button>`:""}${cs.length&&res.lv!="LOW"?`<button class="btn alt" onclick="reportC()">${Y.rpt}</button>`:""}</div></div>`}
+return`<h2 style="margin-top:8px">${t("an")}</h2>
+<div class="row"><span>${t("samples")}:</span>${S[lang].map((s,i)=>`<button class="chip" onclick="samp(${i})">${s.slice(0,34)}…</button>`).join("")}</div>
+<textarea id="msg" placeholder="${t("ph")}" aria-label="${t("ph")}" lang="${lang}">${esc(msg)}</textarea>
+<label for="snd" style="display:block;margin:14px 0 6px;font-weight:700">📞 ${Y.lbl}</label>
+<input id="snd" placeholder="${Y.ph}" aria-label="${Y.lbl}" value="${esc(snd)}" autocomplete="off">
+<div class="row"><button class="btn" onclick="run()">🔍 ${t("analyze")}</button><button class="btn alt" onclick="msg='';snd='';res=null;render()">${t("clear")}</button><button class="btn alt" onclick="mic()">${t("mic")}</button></div>
+<div class="toast" style="color:var(--red)">${note}</div>${out}`}
+function circle(){
+const X=L[lang];
+return`<h2 style="margin-top:8px">🤝 ${X.ciT}</h2><p style="color:var(--mut)">${X.ciD}</p>
+<div class="cols"><div class="card"><input id="cn" placeholder="${X.name}" aria-label="${X.name}" style="margin-bottom:10px"><input id="cp" type="tel" inputmode="tel" placeholder="${X.phone}" aria-label="${X.phone}" value="+91 " style="margin-bottom:10px"><button class="btn" onclick="addC()">➕ ${X.add}</button></div>
+<div class="card"><h3>${X.saved}</h3><p>${X.pick}</p>${contacts.length?contacts.map((c,i)=>`<div class="ct ${i==sel?"sel":""}" onclick="sel=${i};render()"><span><b>${esc(c.n)}</b><br>${esc(c.p)}</span><button class="chip" onclick="event.stopPropagation();contacts.splice(${i},1);sv('sk_contacts',contacts);sel=-1;render()">${X.del}</button></div>`).join(""):`<p>${X.noc}</p>`}
+<p style="font-size:15px"><b>${X.last}:</b> ${msg?esc(msg.slice(0,120))+"…":"—"}</p>
+<button class="btn red" onclick="alertC()" ${sel<0?"disabled style='opacity:.5'":""}>🚨 ${X.alert}</button><div class="toast">${note}</div></div></div>`}
+function samp(i){msg=S[lang][i];snd=SS[i];res=null;note="";render();run()}
+function run(){const el=$("#msg"),se=$("#snd");if(el)msg=el.value;if(se)snd=se.value;
+if(!msg.trim()&&!snd.trim()){note=t("empty");res=null;render();return}
+note="";const has=!!msg.trim();res=has?analyze(msg):{sc:0,lv:"LOW",hits:[],top:null,only:1};
+const org=res.hits.some(r=>["imp","arrest","kyc"].includes(r[0]));
+res.cs=scanAll(snd,has?msg:"",org);res.msc=res.sc;res.ssc=res.cs.reduce((m,k)=>Math.max(m,k.sc),0);
+if(res.cs.length){res.sc=Math.min(100,Math.max(res.msc,res.ssc)+Math.round(Math.min(res.msc,res.ssc)*.4));res.lv=res.sc>=55?"HIGH":res.sc>=25?"MEDIUM":"LOW"}
+st[0]++;if(res.lv!="LOW")st[1]++;st[2]++;sv("sk_stats",st);render()}
+function speak(){if(!res||!window.speechSynthesis)return;speechSynthesis.cancel();const X=L[lang];const u=new SpeechSynthesisUtterance((res.lv=="HIGH"?X.stop+" ":"")+X.lv[res.lv]+". "+(res.only?SL[lang].Eo:X.E)[res.lv]);u.lang=VL[lang];u.rate=.9;speechSynthesis.speak(u)}
+function mic(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){note="Voice input is not supported in this browser.";render();return}const r=new SR();r.lang=VL[lang];r.onresult=e=>{const se=$("#snd");if(se)snd=se.value;msg=(($("#msg")||{}).value||"")+" "+e.results[0][0].transcript;note="";render()};r.onerror=()=>{note="Microphone unavailable.";render()};r.start()}
+function addC(){const n=$("#cn").value.trim(),p=$("#cp").value.trim();if(!n||p.replace(/\D/g,"").length<8)return;contacts.push({n,p});sv("sk_contacts",contacts);sel=contacts.length-1;note="";render()}
+function alertC(){const c=contacts[sel];if(!c)return;const txt=`⚠️ Scam Kavach alert: I received a suspicious message${res?` (risk ${res.sc}/100)`:""}:\n"${msg.slice(0,300)}${snd?` [from: ${snd}]`:""}"\nPlease call me before I do anything.`;window.open("https://wa.me/"+c.p.replace(/\D/g,"")+"?text="+encodeURIComponent(txt),"_blank");st[3]++;sv("sk_stats",st);note=t("sent");render()}
+$("#lang").onchange=e=>{lang=e.target.value;try{localStorage.setItem("sk_lang",lang)}catch(x){};if(view=="analyzer"){const el=$("#msg"),se=$("#snd");if(el)msg=el.value;if(se)snd=se.value}render()};
+function route(){const h=location.hash.slice(1);view=["home","analyzer","circle"].includes(h)?h:"home";note="";render();scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
